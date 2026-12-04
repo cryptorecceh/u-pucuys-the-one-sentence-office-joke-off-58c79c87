@@ -18,7 +18,7 @@ def faults(joke):
     bad = []
     if joke == "":
         bad.append("empty")
-    if joke.strip() == "":
+    elif joke.strip() == "":
         bad.append("blank")
     if joke != joke.strip():
         bad.append("whitespace at an end")
